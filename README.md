@@ -12,6 +12,12 @@
 
 </div>
 
+> **Status (2026-09-15):** this Python server was the prototype. The work is going into the
+> official [stampchain-io/stampchain-mcp](https://github.com/stampchain-io/stampchain-mcp) instead —
+> first PR: [#6, align tools with the live v2 API](https://github.com/stampchain-io/stampchain-mcp/pull/6);
+> the extra coverage (dispensers, holders, wallets, SRC-20 market, SRC-101, blocks) follows as a second PR.
+> This repo stays as a reference and is **not published to PyPI**.
+
 Bitcoin Stamps store data permanently in Bitcoin's UTXO set. [stampchain.io](https://stampchain.io) is the protocol's explorer and API. This server puts that API in front of Claude, Cursor, Windsurf, ElizaOS, LangGraph and every other MCP client — stamps, SRC-20 tokens and their market data, SRC-101 names, collections, dispensers and wallet balances — with no account, no key, and no way to move funds.
 
 ## Quick start
